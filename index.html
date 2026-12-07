@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday!</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<canvas id="c"></canvas>
+<div class="balloons" id="balloons"></div>
+
+<div class="reel" id="reel" aria-hidden="true">
+  <div class="polaroid" id="polaroid">
+    <div class="ph"><img id="photo" alt="Photo"></div>
+    <div class="cap" id="cap"></div>
+  </div>
+</div>
+
+<section class="stage on" id="s1">
+  <h1>Hey <span class="nm">Bhai</span>,<br>there's a gift for you!</h1>
+  <button class="gift" id="gift" aria-label="Open the gift">
+    <span class="box"></span><span class="lid"></span>
+  </button>
+  <p class="hint">Tap the gift to open it</p>
+</section>
+
+<section class="stage" id="s2">
+  <h1>Make a wish, <span class="nm">Bhai</span>!</h1>
+  <div class="cake">
+    <div class="candles" id="candles"></div>
+    <div class="tier t2"></div><div class="tier t1"></div><div class="plate"></div>
+  </div>
+  <p class="hint" id="hint2">Tap each candle, or tap "Blow all".</p>
+  <div>
+    <button class="alt" id="all">Blow all</button>
+  </div>
+</section>
+
+<section class="stage" id="s3">
+  <div class="card">
+    <h1>Happy Birthday,<br><span class="nm">Bhai</span>!</h1>
+    <div class="date" id="date"></div>
+    <p id="msg"></p>
+    <p class="sig" id="sig"></p>
+  </div>
+  <button id="again">Watch again</button><button class="alt" id="replay">Play song</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
